@@ -38,6 +38,23 @@ I work on LLM gateways, Kubernetes platforms, inference serving and observabilit
 
 ## What I work with
 
+**Cloud**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/azure-dark.svg"><img src="assets/stack/azure-light.svg" alt="Azure" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/aws-dark.svg"><img src="assets/stack/aws-light.svg" alt="AWS" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/googlecloud-dark.svg"><img src="assets/stack/googlecloud-light.svg" alt="Google Cloud" height="36"></picture>
+
+**AI**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/openai-dark.svg"><img src="assets/stack/openai-light.svg" alt="OpenAI" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/anthropic-dark.svg"><img src="assets/stack/anthropic-light.svg" alt="Anthropic" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/gemini-dark.svg"><img src="assets/stack/gemini-light.svg" alt="Google Gemini" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/vllm-dark.svg"><img src="assets/stack/vllm-light.svg" alt="vLLM" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/langgraph-dark.svg"><img src="assets/stack/langgraph-light.svg" alt="LangGraph" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mcp-dark.svg"><img src="assets/stack/mcp-light.svg" alt="MCP" height="36"></picture>
+
+**Platform**
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/kubernetes-dark.svg"><img src="assets/stack/kubernetes-light.svg" alt="Kubernetes" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/docker-dark.svg"><img src="assets/stack/docker-light.svg" alt="Docker" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/helm-dark.svg"><img src="assets/stack/helm-light.svg" alt="Helm" height="36"></picture>
@@ -45,7 +62,9 @@ I work on LLM gateways, Kubernetes platforms, inference serving and observabilit
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/terraform-dark.svg"><img src="assets/stack/terraform-light.svg" alt="Terraform" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/githubactions-dark.svg"><img src="assets/stack/githubactions-light.svg" alt="GitHub Actions" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg"><img src="assets/stack/python-light.svg" alt="Python" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/vllm-dark.svg"><img src="assets/stack/vllm-light.svg" alt="vLLM" height="36"></picture>
+
+**Observability**
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/opentelemetry-dark.svg"><img src="assets/stack/opentelemetry-light.svg" alt="OpenTelemetry" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/prometheus-dark.svg"><img src="assets/stack/prometheus-light.svg" alt="Prometheus" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/grafana-dark.svg"><img src="assets/stack/grafana-light.svg" alt="Grafana" height="36"></picture>
