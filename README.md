@@ -1,4 +1,4 @@
-<a href="https://chandubodduluri.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Chandu Bodduluri. I build and operate production AI platforms." width="100%"></picture></a>
+<a href="https://chandubodduluri.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Chandu Bodduluri. I build and operate production AI platforms. Three apps send requests through one LLM gateway to OpenAI, Anthropic and Gemini. When OpenAI is rate limited, the gateway reroutes to Anthropic." width="100%"></picture></a>
 
 I work on LLM gateways, Kubernetes platforms, inference serving and observability. At Thomson Reuters, I was one of the founding engineers on the team that built its internal AI gateway.
 
