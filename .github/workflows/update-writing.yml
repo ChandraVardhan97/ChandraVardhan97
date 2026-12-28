@@ -1,0 +1,29 @@
+name: Update latest writing
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # 08:47 IST
+  workflow_dispatch:
+  pull_request: # Runs the script as a check, without committing.
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-writing-${{ github.ref }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_writing.py
+      - name: Commit if the list changed
+        if: github.event_name != 'pull_request'
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "Chandu B"
+          git config user.email "32214321+ChandraVardhan97@users.noreply.github.com"
+          git commit -m "Update latest writing" README.md
+          git push
